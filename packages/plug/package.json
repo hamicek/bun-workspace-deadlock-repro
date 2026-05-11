@@ -1,0 +1,9 @@
+{
+  "name": "@repro/plug",
+  "version": "0.1.0",
+  "type": "module",
+  "dependencies": {
+    "@repro/lib": "workspace:*",
+    "zod": "^3.23.0"
+  }
+}
